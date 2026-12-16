@@ -9,6 +9,10 @@ claude plugin marketplace add donovanfraser12-dev/claude-skills
 claude plugin install my-skills@claude-skills
 ```
 
+## Reinstall everything
+
+Run `./install.sh`. It installs every toolkit the `my-toolkit` skill relies on.
+
 ## Add a skill
 
 1. Create `skills/<skill-name>/SKILL.md` with `name` and `description` front matter.
