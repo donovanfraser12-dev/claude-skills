@@ -17,4 +17,4 @@ claude plugin install my-skills@claude-skills
 
 ## Skills
 
-- **website-workflow**: which skill to use at each stage of building a website.
+- **my-toolkit**: every installed toolkit, which skill to use for each job, the website pipeline, and how to reinstall it all.
