@@ -1,0 +1,14 @@
+{
+  "name": "claude-skills",
+  "owner": { "name": "donovanfraser12-dev" },
+  "metadata": { "description": "My personal Claude Code skills." },
+  "plugins": [
+    {
+      "name": "my-skills",
+      "description": "My personal Claude Code skills.",
+      "version": "0.1.0",
+      "source": "./",
+      "skills": ["./skills/website-workflow"]
+    }
+  ]
+}

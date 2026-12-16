@@ -1,0 +1,20 @@
+# claude-skills
+
+My personal Claude Code skills, packaged as a plugin.
+
+## Install
+
+```
+claude plugin marketplace add donovanfraser12-dev/claude-skills
+claude plugin install my-skills@claude-skills
+```
+
+## Add a skill
+
+1. Create `skills/<skill-name>/SKILL.md` with `name` and `description` front matter.
+2. Add `"./skills/<skill-name>"` to the `skills` list in `.claude-plugin/marketplace.json`.
+3. Push, then run `claude plugin marketplace update claude-skills`.
+
+## Skills
+
+- **website-workflow**: which skill to use at each stage of building a website.
